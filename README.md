@@ -1,32 +1,26 @@
-# Ibrahima Aw
+# Ibrahima Aw | Identity & Access Management
 
-**Identity & Access Management · Identity Governance · Security Automation**
+I work in enterprise IAM operations across Active Directory, LDAP, Microsoft Entra ID, Okta, NetIQ IDM, and SailPoint access reviews. I build tools around questions I encounter in that work. Did access come off after someone left? Can we trace a review decision to the original entitlement? What changed when two identity systems stopped agreeing?
 
-I work in enterprise IAM operations, with a focus on the practical side of identity security: understanding who has access, why they have it, what changed, and whether the evidence holds up during review.
+My portfolio uses synthetic records to walk through those questions. Start with Employee Offboarding Verification to see how I handle residual access and incomplete evidence, or browse the projects by IAM workflow.
 
-My background spans Active Directory and LDAP, Microsoft Entra ID group administration, Okta access workflows, NetIQ identity operations, SailPoint access review campaigns, and operational/audit workflows involving ServiceNow and Sentinel. I build small, read-only automation tools to make that work more repeatable and easier to investigate.
+**[Walk through an offboarding case](https://github.com/norones-rgb/employee-offboarding-verification-tool/blob/main/DEMO.md)** · [Explore my IAM portfolio](https://norones-rgb.github.io/ad-ldap-exception-risk-analyzer/)
 
-**[Explore my IAM Automation Portfolio](https://norones-rgb.github.io/ad-ldap-exception-risk-analyzer/)** · [Read the engineering overview](https://github.com/norones-rgb/ad-ldap-exception-risk-analyzer/blob/main/IAM-AUTOMATION-PORTFOLIO.md)
+## Featured work
 
-## Featured IAM automation projects
-
-Five independent **PowerShell 7.2+** projects using synthetic fixtures, Pester tests, and GitHub Actions on Windows and Linux. Each produces reviewable HTML, CSV, and JSON evidence without making access changes.
-
-| Project | What it examines |
+| Project | What you can investigate |
 | --- | --- |
-| [AD/LDAP Exception & Risk Analyzer](https://github.com/norones-rgb/ad-ldap-exception-risk-analyzer) | Stale accounts, privileged memberships, authentication and directory exceptions. |
-| [Employee Offboarding Verification](https://github.com/norones-rgb/employee-offboarding-verification-tool) | HR-to-AD-to-application access reconciliation and outstanding offboarding evidence. |
-| [AD Group Membership Change Tracker](https://github.com/norones-rgb/ad-group-membership-change-tracker) | Membership additions/removals, privileged changes and incomplete snapshot coverage. |
-| [Service Account Hygiene Auditor](https://github.com/norones-rgb/service-account-hygiene-auditor) | Traditional service accounts, gMSAs/sMSAs, delegation settings and ownership gaps. |
-| [User Access Review Evidence Generator](https://github.com/norones-rgb/user-access-review-evidence-generator) | Entitlement reconciliation, reviewer decisions, review baselines and evidence gaps. |
+| [Employee Offboarding Verification](https://github.com/norones-rgb/employee-offboarding-verification-tool) | Trace an HR termination through AD and application records to find remaining access and missing evidence. |
+| [User Access Review Evidence Generator](https://github.com/norones-rgb/user-access-review-evidence-generator) | Match reviewer decisions to individual entitlements and compare them with the prior review. |
+| [Entra & Microsoft 365 Access Governance Auditor](https://github.com/norones-rgb/entra-m365-governance-auditor) | Inspect selected Entra access-review evidence, SharePoint inventory, and a governance workflow scorecard. |
+| [AI Identity Incident Investigator](https://github.com/norones-rgb/ai-identity-incident-investigator) | Follow a simulated outage and offboarding sequence back to the source event IDs. |
 
-**[See the visual portfolio →](https://norones-rgb.github.io/ad-ldap-exception-risk-analyzer/)**
+## Explore by IAM workflow
 
-## More work in Python
-
-- **[Entra & Microsoft 365 Access Governance Auditor](https://github.com/norones-rgb/entra-m365-governance-auditor)** — synthetic Entra/SharePoint governance evidence, access-review signals and a scoped audit scorecard.
-- **[Application Access Reconciler](https://github.com/norones-rgb/application-access-reconciler)** — reconciles identity records and application account exports into an investigation queue.
-- **[SaaS License Optimization Analyzer](https://github.com/norones-rgb/saas-license-optimization-analyzer)** — reviews Jira/Confluence license allocations and models potential savings under documented assumptions.
+- **Employee lifecycle & application access** — [Employee Offboarding Verification](https://github.com/norones-rgb/employee-offboarding-verification-tool) · [Application Access Reconciler](https://github.com/norones-rgb/application-access-reconciler)
+- **Access reviews & cloud governance** — [User Access Review Evidence Generator](https://github.com/norones-rgb/user-access-review-evidence-generator) · [Entra & Microsoft 365 Access Governance Auditor](https://github.com/norones-rgb/entra-m365-governance-auditor) · [SaaS License Optimization Analyzer](https://github.com/norones-rgb/saas-license-optimization-analyzer)
+- **Directory & service account controls** — [AD/LDAP Exception & Risk Analyzer](https://github.com/norones-rgb/ad-ldap-exception-risk-analyzer) · [AD Group Membership Change Tracker](https://github.com/norones-rgb/ad-group-membership-change-tracker) · [Service Account Hygiene Auditor](https://github.com/norones-rgb/service-account-hygiene-auditor)
+- **Investigations & ticket triage** — [AI Identity Incident Investigator](https://github.com/norones-rgb/ai-identity-incident-investigator) · [AI IAM Ticket Triage Copilot](https://github.com/norones-rgb/ai-iam-ticket-triage-copilot)
 
 ## Areas I work in
 
@@ -35,8 +29,4 @@ Five independent **PowerShell 7.2+** projects using synthetic fixtures, Pester t
 **Operations and analysis:** ServiceNow · Jira / Confluence · Sentinel · Access reconciliation  
 **Automation:** PowerShell · Python · CSV / JSON · HTML reporting · Pester · GitHub Actions
 
-## How I approach the work
-
-An incomplete export should not look like successful offboarding. A missing approval should not be silently treated as valid access. My projects are designed to surface those uncertainties and give operators something concrete to review.
-
-> **Portfolio scope:** These are independent, synthetic-data demonstrations, not employer deployments or certifications of production security. The analyzers are read-only; remediation and access decisions remain with authorized people and processes.
+[PowerShell toolkit engineering guide](https://github.com/norones-rgb/ad-ldap-exception-risk-analyzer/blob/main/IAM-AUTOMATION-PORTFOLIO.md)
